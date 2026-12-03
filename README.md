@@ -2,7 +2,7 @@
 
 An interactive companion for the article about proving whether an AI agent creates business value. The visible product is intentionally a compact measurement surface: it connects controlled exposure to outcomes, cost, latency, uncertainty, and segment behavior without repeating the article around it.
 
-This is a self-contained Next.js and TypeScript application using deterministic synthetic event fixtures. It requires no live model, production analytics account, credentials, or network request at runtime and is designed for eventual Vercel hosting.
+This is a self-contained Next.js and TypeScript application using deterministic synthetic event fixtures. The demo's analysis requires no live model, Algolia analytics account, or private credentials. When configured, anonymous page views are sent separately to Conduit; ranking and value outputs remain fixture-driven.
 
 ## Demo experience
 
@@ -28,7 +28,7 @@ The fixture demonstrates a measurement method; it does not prove that a live age
 - Pure TypeScript analysis functions, including seeded bootstrap uncertainty.
 - Server-rendered editorial shell with a focused interactive measurement island.
 - Accessible tables and charts, responsive layout, and reduced-motion support.
-- No live model, analytics provider, database, or secret required for the baseline.
+- No live model, Algolia analytics provider, database, or secret is required for the baseline; optional anonymous Conduit page views are separate from measurement fixtures.
 
 ## Working locally
 
@@ -43,4 +43,8 @@ npm run test
 npm run build
 ```
 
-The demo is complete only when it runs from a clean checkout and the production build succeeds without a live analytics account.
+The demo is complete only when it runs from a clean checkout and the production build succeeds without a live model or Algolia analytics account.
+
+## Analytics and privacy
+
+The site records anonymous page views in Conduit when `NEXT_PUBLIC_CONDUIT_APP_KEY` is configured. The public key must be registered to the exact production origin. Tracking respects browser Do Not Track and does not change the synthetic measurement data.

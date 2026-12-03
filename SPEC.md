@@ -84,7 +84,7 @@ Do not infer causal validity from the synthetic dataset. The methodology must st
 - Server-rendered viewport shell, fixture payload, and default report.
 - Small client component for cohort/view controls and disclosures.
 - Pure analysis and seeded sampling modules with unit tests.
-- No required API route, database, live model, or secret. The shared folder-level SignalDock integration is optional, records anonymous page reads only, and is not part of the synthetic measurement fixture.
+- No required API route, database, live model, or secret. The shared Conduit integration is optional, records anonymous page views only, and is not part of the synthetic measurement fixture.
 
 ## 9. Future real-data boundary
 

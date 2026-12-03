@@ -15,10 +15,10 @@
     "node": ">=20.9.0"
   },
   "dependencies": {
-    "@fielddaylabs/signaldock-sdk": "1.0.2",
     "next": "latest",
     "react": "latest",
-    "react-dom": "latest"
+    "react-dom": "latest",
+    "@fielddaylabs/conduit-sdk": "file:vendor/conduit/fielddaylabs-conduit-sdk-0.1.1.tgz"
   },
   "devDependencies": {
     "@types/node": "latest",
