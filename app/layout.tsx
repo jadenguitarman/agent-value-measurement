@@ -16,7 +16,7 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body><Suspense fallback={null}><SignalDockPageView /></Suspense>{children}</body>
+      <body><Suspense fallback={null}><ConduitPageView /></Suspense>{children}</body>
     </html>
   );
 }
